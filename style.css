@@ -220,7 +220,7 @@ p{
   align-items: center;
   gap: 30px;
   padding: 20px 40px;
-  background-color: rgba(127, 98, 105, 0.247);
+  background-color: #123d36f3;
 }
 
 .about-img {
@@ -233,6 +233,7 @@ p{
 }
 .about-text {
   flex: 1;
+  color: #e6dfd2;
 
 }
 
