@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sefora Escapes | Booking</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="forms.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="Sefora Escapes Logo">
+            <h2>Sefora Escapes</h2>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="about.html">About Us</a>
+            <a href="booking.html" class="active">Booking</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <section class="page-hero booking-hero">
+        <h1>Plan Your Next Adventure</h1>
+        <p>Fill in your travel details below and choose your favourite destination.
+           Sefora Escapes will take care of the rest and make your trip unforgettable.</p>
+    </section>
+
+    <main class="container">
+
+        <!-- Booking form -->
+        <section class="card">
+            <h2>Book Your Trip</h2>
+
+            <form id="bookingForm">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+
+                <div class="row-2">
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    </div>
+                    <div>
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX" required>
+                    </div>
+                </div>
+
+                <label for="destination">Select Destination</label>
+                <select id="destination" name="destination" required>
+                    <option value="">-- Choose a destination --</option>
+                    <optgroup label="Pakistan">
+                        <option>Hunza Valley, Pakistan</option>
+                        <option>Skardu, Pakistan</option>
+                        <option>Naran Kaghan, Pakistan</option>
+                        <option>Swat Valley, Pakistan</option>
+                    </optgroup>
+                    <optgroup label="International">
+                        <option>Paris, France</option>
+                        <option>Budapest, Hungary</option>
+                        <option>The Maldives</option>
+                        <option>Saudi Arabia</option>
+                        <option>Istanbul, Turkey</option>
+                        <option>Spain</option>
+                        <option>Rome</option>
+                        <option>Thailand</option>
+                        <option>Switzerland</option>
+                        <option>Argentina</option>
+                    </optgroup>
+                </select>
+
+                <label for="package">Select Travel Package</label>
+                <select id="package" name="package" required>
+                    <option value="">-- Choose a package --</option>
+                    <option>Hunza Valley Tour - 3 Days (Rs. 15,000)</option>
+                    <option>Skardu Adventure Tour - 5 Days (Rs. 25,000)</option>
+                    <option>Murree Family Tour - 4 Days (Rs. 18,000)</option>
+                    <option>Naran Kaghan Tour - 6 Days (Rs. 22,000)</option>
+                    <option>Custom Package</option>
+                </select>
+
+                <div class="row-2">
+                    <div>
+                        <label for="people">Number of People</label>
+                        <input type="number" id="people" name="people" min="1" max="50" placeholder="e.g. 4" required>
+                    </div>
+                    <div>
+                        <label for="date">Travel Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn">Submit Booking</button>
+                <p class="success-msg" id="successMsg"></p>
+            </form>
+        </section>
+
+        <!-- Side information -->
+        <aside class="side-column">
+            <div class="card">
+                <img class="card-img" src="images/Swat Valley.jfif" alt="Swat Valley">
+                <h3>Why Book With Us?</h3>
+                <ul>
+                    <li><i class="fa-solid fa-earth-asia"></i> Pakistan &amp; international destinations</li>
+                    <li><i class="fa-solid fa-wallet"></i> Affordable travel packages</li>
+                    <li><i class="fa-solid fa-compass"></i> Helpful travel guidance</li>
+                    <li><i class="fa-solid fa-star"></i> Memorable travel experiences</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>Booking Information</h3>
+                <ul>
+                    <li>Fill in all fields carefully.</li>
+                    <li>Our team will contact you within 24 hours.</li>
+                    <li>Prices shown are sample amounts.</li>
+                    <li>Need help? <a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sefora Escapes. All rights reserved.</p>
+    </footer>
+
+    <script>
+        const form = document.getElementById("bookingForm");
+        const msg = document.getElementById("successMsg");
+
+        // Past dates are not allowed
+        document.getElementById("date").min = new Date().toISOString().split("T")[0];
+
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            const name = document.getElementById("fullname").value;
+            const dest = document.getElementById("destination").value;
+            msg.textContent = "Thank you, " + name + "! Your booking request for " + dest + " has been received.";
+            msg.style.display = "block";
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>
