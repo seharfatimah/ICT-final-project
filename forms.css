@@ -1,0 +1,363 @@
+/* =========================================
+   Sefora Escapes - Booking & Contact styles
+   (header/footer included so pages work alone)
+   ========================================= */
+
+:root {
+    --green: #1f4d3a;
+    --green-dark: #163829;
+    --tan: #c9b98a;
+    --brown: #6b5320;
+    --cream: #f6efdc;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: var(--tan);
+    color: #2b2b2b;
+    line-height: 1.6;
+}
+
+/* ---------- Header / Navbar ---------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 10px 50px;
+    background-color: var(--green);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+}
+
+.brand img {
+    height: 55px;
+    width: auto;
+}
+
+.brand h2 {
+    color: var(--white);
+    font-size: 26px;
+    letter-spacing: 1.5px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 16px;
+    padding: 6px 2px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #e8be82;
+    border-bottom-color: #e8be82;
+}
+
+/* ---------- Page banner (background image) ---------- */
+.page-hero {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 50px;
+    color: var(--white);
+    background-size: cover;
+    background-position: center;
+}
+
+.booking-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.6)),
+        url("images/hunza.png");
+}
+
+.contact-hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.6)),
+        url("images/skardu.png");
+}
+
+.page-hero h1 {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.page-hero p {
+    max-width: 700px;
+    font-size: 17px;
+}
+
+/* ---------- Layout ---------- */
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* ---------- Cards ---------- */
+.card {
+    background-color: var(--brown);
+    color: var(--white);
+    border-radius: 14px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+
+.card h3 {
+    margin-bottom: 14px;
+    font-size: 20px;
+    color: #f0d9a8;
+}
+
+/* ---------- Forms ---------- */
+form label {
+    display: block;
+    margin: 14px 0 6px;
+    font-size: 15px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    background-color: var(--cream);
+    color: #222;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #e8be82;
+    box-shadow: 0 0 0 3px rgba(232, 190, 130, 0.35);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.row-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 12px 30px;
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: var(--green-dark);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+}
+
+form .btn {
+    width: 100%;
+}
+
+.success-msg {
+    display: none;
+    margin-top: 18px;
+    padding: 14px;
+    border-radius: 8px;
+    background-color: var(--cream);
+    color: var(--green);
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ---------- Info side cards ---------- */
+.side-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.side-column ul {
+    list-style: none;
+}
+
+.side-column li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 15px;
+}
+
+.side-column li:last-child {
+    border-bottom: none;
+}
+
+.side-column a {
+    color: #f0d9a8;
+    text-decoration: none;
+}
+
+.side-column a:hover {
+    text-decoration: underline;
+}
+
+.card-img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 14px;
+    transition: 0.4s;
+}
+
+.card-img:hover {
+    transform: scale(1.04);
+}
+
+/* ---------- Contact page extras ---------- */
+.contact-grid {
+    max-width: 1100px;
+    margin: 50px auto 20px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.info-box {
+    background-color: var(--brown);
+    color: var(--white);
+    text-align: center;
+    padding: 26px 16px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
+}
+
+.info-box:hover {
+    transform: translateY(-6px);
+}
+
+.info-box .icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.info-box h3 {
+    margin-bottom: 6px;
+    color: #f0d9a8;
+}
+
+.info-box a {
+    color: var(--white);
+    text-decoration: none;
+}
+
+.info-box a:hover {
+    text-decoration: underline;
+}
+
+.container.single {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 30px;
+}
+
+/* Small map illustration */
+.map-box {
+    background: var(--cream);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.map-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: var(--green);
+    color: var(--white);
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 850px) {
+    header {
+        padding: 10px 20px;
+        justify-content: center;
+    }
+
+    nav {
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .container,
+    .container.single {
+        grid-template-columns: 1fr;
+    }
+
+    .row-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .page-hero {
+        padding: 40px 20px;
+    }
+
+    .page-hero h1 {
+        font-size: 30px;
+    }
+}
