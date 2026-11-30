@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sefora Escapes | Contact Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="forms.css">
+</head>
+<body>
+ 
+    <header>
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="Sefora Escapes Logo">
+            <h2>Sefora Escapes</h2>
+        </a>
+ 
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+            <a href="about.html">About Us</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </nav>
+    </header>
+ 
+    <section class="page-hero contact-hero">
+        <h1>Contact Our Travel Agency</h1>
+        <p>Have questions about our travel packages or destinations?
+           Get in touch with Sefora Escapes and we will be happy to help you.</p>
+    </section>
+ 
+    <!-- Contact detail boxes -->
+    <section class="contact-grid">
+        <div class="info-box">
+           <div class="icon"><i class="fa-solid fa-phone"></i></div>
+            <h3>Phone</h3>
+            <p><a href="tel:+923001234567">+92 300 1234567</a></p>
+        </div>
+        <div class="info-box">
+            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+            <h3>Email</h3>
+            <p><a href="mailto:info@seforaescapes.com">info@seforaescapes.com</a></p>
+        </div>
+        <div class="info-box">
+            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+            <h3>Office Address</h3>
+            <p>Main Boulevard, Lahore, Pakistan</p>
+        </div>
+        <div class="info-box">
+            <div class="icon"><i class="fa-solid fa-globe"></i></div>
+            <h3>Follow Us</h3>
+            <p>
+                <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+                <a href="https://www.instagram.com" target="_blank">Instagram</a>
+            </p>
+        </div>
+    </section>
+ 
+    <main class="container single">
+ 
+        <!-- Contact form -->
+        <section class="card">
+            <h2>Send Us a Message</h2>
+ 
+            <form id="contactForm">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+ 
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="example@email.com" required>
+ 
+                <label for="message">Your Message</label>
+                <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+ 
+                <button type="submit" class="btn">Send Message</button>
+                <p class="success-msg" id="successMsg"></p>
+            </form>
+        </section>
+ 
+        <!-- Map illustration -->
+        <aside class="card">
+            <h3>Find Us Here</h3>
+            <div class="map-box">
+                <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map illustration">
+                    <rect width="400" height="300" fill="#e8f0dc"/>
+                    <path d="M0 210 Q100 170 200 205 T400 190 V300 H0 Z" fill="#cfe3c2"/>
+                    <path d="M0 120 L400 90" stroke="#ffffff" stroke-width="14"/>
+                    <path d="M130 0 L170 300" stroke="#ffffff" stroke-width="14"/>
+                    <path d="M290 0 L250 300" stroke="#ffffff" stroke-width="10"/>
+                    <path d="M0 250 L400 240" stroke="#ffffff" stroke-width="8"/>
+                    <rect x="40" y="30" width="60" height="45" rx="6" fill="#a9cfa0"/>
+                    <rect x="310" y="130" width="60" height="50" rx="6" fill="#a9cfa0"/>
+                    <circle cx="215" cy="105" r="42" fill="#1f4d3a" opacity="0.15"/>
+                    <path d="M215 70 C197 70 185 83 185 98 C185 120 215 150 215 150 C215 150 245 120 245 98 C245 83 233 70 215 70 Z" fill="#1f4d3a"/>
+                    <circle cx="215" cy="98" r="10" fill="#e8be82"/>
+                    <text x="215" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1f4d3a" font-weight="bold">Sefora Escapes</text>
+                </svg>
+            </div>
+            <ul style="margin-top:16px; list-style:none;">
+               <li><i class="fa-solid fa-clock"></i> Mon - Sat: 9:00 AM - 6:00 PM</li>
+               <li><i class="fa-solid fa-location-dot"></i> Main Boulevard, Lahore, Pakistan</li>
+            </ul>
+            <a href="booking.html" class="btn">Book a Trip</a>
+        </aside>
+ 
+    </main>
+ 
+    <footer>
+        <p>&copy; 2026 Sefora Escapes. All rights reserved.</p>
+    </footer>
+ 
+    <script>
+        const form = document.getElementById("contactForm");
+        const msg = document.getElementById("successMsg");
+ 
+        form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            msg.textContent = "Thank you, " + document.getElementById("name").value + "! Your message has been sent.";
+            msg.style.display = "block";
+            form.reset();
+        });
+    </script>
+ 
+</body>
+</html>
+ 
