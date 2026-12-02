@@ -55,7 +55,7 @@
  
     <main class="container single">
  
-        <!-- Contact form -->
+        
         <section class="card">
             <h2>Send Us a Message</h2>
  
@@ -76,20 +76,25 @@
         <aside class="card">
             <h3>Find Us Here</h3>
             <div class="map-box">
-                <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map illustration">
-                    <rect width="400" height="300" fill="#e8f0dc"/>
-                    <path d="M0 210 Q100 170 200 205 T400 190 V300 H0 Z" fill="#cfe3c2"/>
-                    <path d="M0 120 L400 90" stroke="#ffffff" stroke-width="14"/>
-                    <path d="M130 0 L170 300" stroke="#ffffff" stroke-width="14"/>
-                    <path d="M290 0 L250 300" stroke="#ffffff" stroke-width="10"/>
-                    <path d="M0 250 L400 240" stroke="#ffffff" stroke-width="8"/>
-                    <rect x="40" y="30" width="60" height="45" rx="6" fill="#a9cfa0"/>
-                    <rect x="310" y="130" width="60" height="50" rx="6" fill="#a9cfa0"/>
-                    <circle cx="215" cy="105" r="42" fill="#1f4d3a" opacity="0.15"/>
-                    <path d="M215 70 C197 70 185 83 185 98 C185 120 215 150 215 150 C215 150 245 120 245 98 C245 83 233 70 215 70 Z" fill="#1f4d3a"/>
-                    <circle cx="215" cy="98" r="10" fill="#e8be82"/>
-                    <text x="215" y="178" text-anchor="middle" font-family="Georgia, serif" font-size="18" fill="#1f4d3a" font-weight="bold">Sefora Escapes</text>
-                </svg>
+                <div class="map">
+    <div class="green-area"></div>
+
+    <div class="road road1"></div>
+    <div class="road road2"></div>
+    <div class="road road3"></div>
+    <div class="road road4"></div>
+
+    <div class="building building1"></div>
+    <div class="building building2"></div>
+
+    <div class="location">
+        <div class="pin">
+            <div class="pin-circle"></div>
+        </div>
+
+        <h3>Sefora Escapes</h3>
+    </div>
+</div>
             </div>
             <ul style="margin-top:16px; list-style:none;">
                <li><i class="fa-solid fa-clock"></i> Mon - Sat: 9:00 AM - 6:00 PM</li>
@@ -105,17 +110,32 @@
     </footer>
  
     <script>
-        const form = document.getElementById("contactForm");
-        const msg = document.getElementById("successMsg");
- 
-        form.addEventListener("submit", function (e) {
-            e.preventDefault();
-            msg.textContent = "Thank you, " + document.getElementById("name").value + "! Your message has been sent.";
-            msg.style.display = "block";
-            form.reset();
-        });
+        <form id="bookingForm" onsubmit="return bookingMessage()">
+
+    <input type="text" id="fullname" placeholder="Full Name" required>
+
+    <input type="date" id="date" required>
+
+    <input type="text" id="destination" placeholder="Destination" required>
+
+    <button type="submit">Book Now</button>
+
+</form>
+
+<p id="successMsg" style="display:none;"></p>
+        <form action="#" method="post">
+    <input type="text" id="name" placeholder="Your Name" required>
+
+    <input type="email" placeholder="Your Email" required>
+
+    <textarea placeholder="Your Message" required></textarea>
+
+    <button type="submit">Send Message</button>
+</form>
     </script>
  
 </body>
 </html>
+ 
+            
  
