@@ -8,20 +8,23 @@
     <link rel="stylesheet" href="forms.css">
 </head>
 <body>
-<header>
-        <div class="brand">
-            <img src="images/Logo.png" alt="Sefora Escapes Logo">
+
+    <header>
+        <a href="index.html" class="brand">
+            <img src="images/logo.png" alt="Sefora Escapes Logo">
             <h2>Sefora Escapes</h2>
-        </div>
+        </a>
+
         <nav>
             <a href="index.html">Home</a>
             <a href="destinations.html">Destinations</a>
             <a href="packages.html">Packages</a>
             <a href="about.html">About Us</a>
-            <a href="booking.html">Booking</a>
+            <a href="booking.html" class="active">Booking</a>
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
+
     <section class="page-hero booking-hero">
         <h1>Plan Your Next Adventure</h1>
         <p>Fill in your travel details below and choose your favourite destination.
@@ -129,20 +132,19 @@
     </footer>
 
     <script>
-        const form = document.getElementById("bookingForm");
-        const msg = document.getElementById("successMsg");
+       <form id="bookingForm" onsubmit="return bookingMessage()">
 
-        // Past dates are not allowed
-        document.getElementById("date").min = new Date().toISOString().split("T")[0];
+    <input type="text" id="fullname" placeholder="Full Name" required>
 
-        form.addEventListener("submit", function (e) {
-            e.preventDefault();
-            const name = document.getElementById("fullname").value;
-            const dest = document.getElementById("destination").value;
-            msg.textContent = "Thank you, " + name + "! Your booking request for " + dest + " has been received.";
-            msg.style.display = "block";
-            form.reset();
-        });
+    <input type="date" id="date" required>
+
+    <input type="text" id="destination" placeholder="Destination" required>
+
+    <button type="submit">Book Now</button>
+
+</form>
+
+<p id="successMsg" style="display:none;"></p>
     </script>
 
 </body>
