@@ -25,7 +25,7 @@ body {
     line-height: 1.6;
 }
 
-/* ---------- Header / Navbar ---------- */
+
 header {
     display: flex;
     justify-content: space-between;
@@ -78,7 +78,7 @@ nav a.active {
     border-bottom-color: #e8be82;
 }
 
-/* ---------- Page banner (background image) ---------- */
+
 .page-hero {
     min-height: 300px;
     display: flex;
@@ -91,13 +91,13 @@ nav a.active {
 }
 
 .booking-hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.6)),
-        url("images/hunza.png");
+    background-image: none;
+    background-color: var(--brown);
 }
 
 .contact-hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.6)),
-        url("images/skardu.png");
+    background-image: none;
+    background-color: var(--brown);
 }
 
 .page-hero h1 {
@@ -110,7 +110,7 @@ nav a.active {
     font-size: 17px;
 }
 
-/* ---------- Layout ---------- */
+
 .container {
     max-width: 1100px;
     margin: 50px auto;
@@ -121,7 +121,6 @@ nav a.active {
     align-items: start;
 }
 
-/* ---------- Cards ---------- */
 .card {
     background-color: var(--brown);
     color: var(--white);
@@ -142,7 +141,7 @@ nav a.active {
     color: #f0d9a8;
 }
 
-/* ---------- Forms ---------- */
+
 form label {
     display: block;
     margin: 14px 0 6px;
@@ -218,7 +217,7 @@ form .btn {
     font-weight: bold;
 }
 
-/* ---------- Info side cards ---------- */
+
 .side-column {
     display: flex;
     flex-direction: column;
@@ -261,7 +260,7 @@ form .btn {
     transform: scale(1.04);
 }
 
-/* ---------- Contact page extras ---------- */
+
 .contact-grid {
     max-width: 1100px;
     margin: 50px auto 20px;
@@ -322,8 +321,7 @@ form .btn {
     display: block;
 }
 
-/* ---------- Footer ---------- */
-footer {
+
     background-color: var(--green);
     color: var(--white);
     text-align: center;
@@ -332,7 +330,7 @@ footer {
     font-size: 14px;
 }
 
-/* ---------- Responsive ---------- */
+
 @media (max-width: 850px) {
     header {
         padding: 10px 20px;
